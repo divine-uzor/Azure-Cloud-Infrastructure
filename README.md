@@ -12,13 +12,13 @@ The emphasis is on understanding how infrastructure decisions support business n
 
 | Lab | Project | What it covers |
 |---|---|---|
-| 01 | [Building a Virtual Network and Deploying a Windows Server VM](Lab-01-Building-a-Virtual-Network-and-Deploying-a-Windows-Server-VM/) | Creating an Azure virtual network and subnet, then deploying a Windows Server virtual machine. |
-| 02 | [Deploying Windows and Linux VMs Across Subnets](Lab-02-Deploying-Windows-and-Linux-VMs-Across-Subnets/) | Deploying Windows and Linux virtual machines across subnets and availability zones, connecting to the VMs, and hosting a web page with IIS. |
-| 03 | [VNet Peering and Temporary Disk Data Loss](Lab-03-VNet-Peering-and-Temporary-Disk-Data-Loss/) | Connecting two virtual networks with VNet peering and demonstrating what happens to data stored on a VM's temporary disk after deallocation. |
-| 04 | [Azure Disk Snapshot and File Recovery](Lab-04-Azure-Disk-Snapshot-and-File-Recovery/) | Creating and attaching a managed data disk, taking an incremental snapshot, restoring a disk, and recovering a deleted file with SHA256 verification. |
-| 05 | [Azure VM Resizing and VMSS Autoscaling](Lab-05-Azure-VM-Resizing-and-VMSS-Autoscaling/) | Demonstrating vertical VM resizing, deploying a Virtual Machine Scale Set, and configuring CPU-based scale-out and scale-in rules. |
-| 06 | [Remote Access to a Private Windows Server VM Using Azure Bastion](Lab-06-Remote-Access-to-a-Private-Windows-Server-VM-Using-Azure-Bastion/) | Deploying Azure Bastion and securely connecting to a Windows Server VM that has no public IP address. |
-| 07 | [Connecting a Remote Computer to Azure with a Point-to-Site VPN](Lab-07-Connecting-a-Remote-Computer-to-Azure-with-a-Point-to-Site-VPN/) | Creating a VPN gateway, generating certificates, configuring Point-to-Site VPN, installing Azure VPN Client, and testing access to a private VM. |
+| 01 | [Building a Virtual Network and Deploying a Windows Server VM](Lab-01-Building-a-Virtual-Network-and-Deploying-a-Windows-Server-VM/README%20.md) | Creating an Azure virtual network and subnet, then deploying a Windows Server virtual machine. |
+| 02 | [Deploying Windows and Linux VMs Across Subnets](Lab-02-Deploying-Windows-and-Linux-VMs-Across-Subnets/README.md) | Deploying Windows and Linux virtual machines across subnets and availability zones, connecting to the VMs, and hosting a web page with IIS. |
+| 03 | [VNet Peering and Temporary Disk Data Loss](Lab-03-VNet-Peering-and-Temporary-Disk-Data-Loss/README.md) | Connecting two virtual networks with VNet peering and demonstrating what happens to data stored on a VM's temporary disk after deallocation. |
+| 04 | [Azure Disk Snapshot and File Recovery](Lab-04-Azure-Disk-Snapshot-and-File-Recovery/README.md) | Creating and attaching a managed data disk, taking an incremental snapshot, restoring a disk, and recovering a deleted file with SHA256 verification. |
+| 05 | [Azure VM Resizing and VMSS Autoscaling](Lab-05-Azure-VM-Resizing-and-VMSS-Autoscaling/README.md) | Demonstrating vertical VM resizing, deploying a Virtual Machine Scale Set, and configuring CPU-based scale-out and scale-in rules. |
+| 06 | [Remote Access to a Private Windows Server VM Using Azure Bastion](Lab-06-Remote-Access-to-a-Private-Windows-Server-VM-Using-Azure-Bastion/README.md) | Deploying Azure Bastion and securely connecting to a Windows Server VM that has no public IP address. |
+| 07 | [Connecting a Remote Computer to Azure with a Point-to-Site VPN](Lab-07-Connecting-a-Remote-Computer-to-Azure-with-a-Point-to-Site-VPN/README%20.md) | Creating a VPN gateway, generating certificates, configuring Point-to-Site VPN, installing Azure VPN Client, and testing access to a private VM. |
 
 ## Skills and services demonstrated
 
