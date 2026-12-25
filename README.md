@@ -51,6 +51,3 @@ Open an individual lab folder to review its full procedure, configuration detail
 
 This is an evolving portfolio of Azure infrastructure labs. Additional labs and projects will be added as I expand the range of Azure administration scenarios documented here.
 
----
-
-**Prepared by Divine Uzor**
